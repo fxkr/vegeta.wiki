@@ -13,7 +13,7 @@ A script that uses vegeta to achieve this is available in the [scripts/load-ramp
 [LWAN](https://lwan.ws/):
 [![Connections vs latency and success rate (LWAN)](images/load-ramping-requests-lwan.png)](images/load-ramping-requests-lwan.png)
 
-Note that both axes are logarithmic. It is easy to see that LWAN performs significantly better than Python's included web server. In both cases, the latency distribution degrades way earlier than the success rate. Interestingly, at first, as the request rate goes up, the latency actually goes down.
+Note that all axes are logarithmic. It is easy to see that LWAN performs significantly better than Python's included web server. In both cases, the latency distribution degrades way earlier than the success rate. Interestingly, at first, as the request rate goes up, the latency actually goes down.
 
 These benchmarks were taken on a Thinkpad T480s and are meant as examples only, not as authoritative comparison of these web servers.
 
