@@ -1,4 +1,4 @@
-To quote Brendan Gregg, [Systems Performance](http://www.brendangregg.com/sysperfbook.html), chapter 12.3.7 Ramping Load:
+To quote Brendan Gregg's excellent [Systems Performance](http://www.brendangregg.com/sysperfbook.html) book, chapter 12.3.7 Ramping Load:
 
 > "This is a simple method for determining the maximum throughput a system can handle. In involves adding load in small increments and measuring the delivered throughput until a limit is reached. The results can be graphed, showing a scalability profile. This profile can be studied visually[...]
 > 
