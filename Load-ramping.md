@@ -4,13 +4,7 @@ To quote Brendan Gregg, [Systems Performance](http://www.brendangregg.com/sysper
 > 
 > [...] When following this approach, measure latency as well as the throughput, especially the latency distribution. [...] If you push load too high, latency may become so high that it is no longer reasonable to consider the result as valid. Ask yourself if the delivered latency would be acceptable to a customer."
 
-A script that uses vegeta to achieve this is available in the [scripts/load-ramping/](https://github.com/tsenart/vegeta/tree/master/scripts/load-ramping) directory. 
-
-
-
-
-This script will automatically run vegeta against a target with different request
-rates and graph the latency distribution and success rate at each request rate.
+A script that uses vegeta to achieve this is available in the [scripts/load-ramping/](https://github.com/tsenart/vegeta/tree/master/scripts/load-ramping) directory. It will automatically run vegeta against a target with different request rates and graph the latency distribution and success rate at each request rate.
 
 Usage:
 
@@ -20,9 +14,10 @@ echo GET http://localhost:8080/ | python3 ramp-requests.py
 
 Dependencies:
 
+* vegeta
 * Python 3
 * Gnuplot
 
-For more documentation, see https://github.com/tsenart/vegeta/wiki/Load-ramping
+Example output:
 
 [![Connections vs latency and success rate](images/load-ramping-requests.png)](images/load-ramping-requests.png)
