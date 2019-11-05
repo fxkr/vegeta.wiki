@@ -4,6 +4,11 @@ To quote Brendan Gregg, [Systems Performance](http://www.brendangregg.com/sysper
 > 
 > [...] When following this approach, measure latency as well as the throughput, especially the latency distribution. [...] If you push load too high, latency may become so high that it is no longer reasonable to consider the result as valid. Ask yourself if the delivered latency would be acceptable to a customer."
 
+A script that uses vegeta to achieve this is provided in the [scripts/load-ramping/](https://github.com/tsenart/vegeta/tree/master/scripts/load-ramping) directory. 
+
+
+
+
 This script will automatically run vegeta against a target with different request
 rates and graph the latency distribution and success rate at each request rate.
 
