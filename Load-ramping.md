@@ -1,4 +1,10 @@
-# Load ramping
+"This is a simple method for determining the maximum throughput a system can handle. In involves adding load in small increments and measuring the delivered throughput until a limit is reached. The results can be graphed, showing a scalability profile. This profile can be studied visually or by using scalability models.
+
+[...] When following this approach, measure latency as well as the throughput, especially the latency distribution. [...] If you push load too high, latency may become so high that it is no longer reasonable to consider the result as valid. Ask yourself if the delivered latency would be acceptable to a customer."
+
+(Brendan Gregg, [Systems Performance](http://www.brendangregg.com/sysperfbook.html), chapter 12.3.7 Ramping Load.)
+
+
 
 This script will automatically run vegeta against a target with different request
 rates and graph the latency distribution and success rate at each request rate.
