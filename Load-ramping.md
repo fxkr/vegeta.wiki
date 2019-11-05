@@ -10,7 +10,6 @@ A script that uses vegeta to achieve this is available in the [scripts/load-ramp
 
 `python3 -m http.server`:
 [![Connections vs latency and success rate (python3 -m http.server)](images/load-ramping-requests-python.png)](images/load-ramping-requests-python.png)
-
 [LWAN](https://lwan.ws/):
 [![Connections vs latency and success rate (LWAN)](images/load-ramping-requests-lwan.png)](images/load-ramping-requests-lwan.png)
 
