@@ -6,20 +6,24 @@ To quote Brendan Gregg, [Systems Performance](http://www.brendangregg.com/sysper
 
 A script that uses vegeta to achieve this is available in the [scripts/load-ramping/](https://github.com/tsenart/vegeta/tree/master/scripts/load-ramping) directory. It will automatically run vegeta against a target with different request rates and graph the latency distribution and success rate at each request rate.
 
-Usage:
+# Example output
+
+`python3 -m http.server`
+
+[![Connections vs latency and success rate (python3 -m http.server)](images/load-ramping-requests-python.png)](images/load-ramping-requests-python.png)
+
+[LWAN](https://lwan.ws/)
+
+[![Connections vs latency and success rate (LWAN)](images/load-ramping-requests-lwan.png)](images/load-ramping-requests-lwan.png)
+
+# Usage
 
 ```
 echo GET http://localhost:8080/ | python3 ramp-requests.py
 ```
 
-Dependencies:
+# Dependencies
 
 * vegeta
 * Python 3
 * Gnuplot
-
-Example output:
-
-[![Connections vs latency and success rate (python3 -m http.server)](images/load-ramping-requests-python.png)](images/load-ramping-requests-python.png)
-
-[![Connections vs latency and success rate (LWAN)](images/load-ramping-requests-lwan.png)](images/load-ramping-requests-lwan.png)
