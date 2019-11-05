@@ -20,4 +20,6 @@ Dependencies:
 
 Example output:
 
-[![Connections vs latency and success rate](images/load-ramping-requests.png)](images/load-ramping-requests.png)
+[![Connections vs latency and success rate (python3 -m http.server)](images/load-ramping-requests-python.png)](images/load-ramping-requests-python.png)
+
+[![Connections vs latency and success rate (LWAN)](images/load-ramping-requests-lwan.png)](images/load-ramping-requests-lwan.png)
